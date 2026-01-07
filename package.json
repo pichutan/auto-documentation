@@ -1,0 +1,33 @@
+{
+  "name": "ts-doc-generator",
+  "version": "1.0.0",
+  "description": "AI-powered TypeScript documentation generator using Ollama",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "doc": "ts-node src/index.ts",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "example": "ts-node src/index.ts examples/sample.ts",
+    "test-parser": "ts-node test-parser.ts"
+  },
+  "keywords": [
+    "typescript",
+    "documentation",
+    "jsdoc",
+    "ollama",
+    "ai",
+    "code-generation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
