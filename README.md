@@ -242,11 +242,6 @@ npm run test-parser examples/sample.ts
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 💬 Support
-
-- 🐛 [Report bugs](https://github.com/yourusername/ts-doc-generator/issues)
-- 💡 [Request features](https://github.com/yourusername/ts-doc-generator/issues)
-- 📧 Contact: your.email@example.com
 
 ## ⭐ Star History
 
@@ -254,6 +249,6 @@ If you find this project useful, please consider giving it a star! It helps othe
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by [Pichutan]**
 
 **Powered by Qwen2.5-Coder and Ollama**
